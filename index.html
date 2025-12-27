@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casino Night Party</title>
+    <style>
+        /* Video de fondo */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            overflow: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        video {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+            transform: translate(-50%, -50%);
+            object-fit: cover;
+        }
+
+        /* Contenedor principal */
+        .contenido {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding-top: 50%;
+        }
+
+        /* Botón WhatsApp */
+        .whatsapp {
+            display: inline-block;
+            font-size: 2em;
+            color: #25D366; /* Verde WhatsApp */
+            text-decoration: none;
+            font-weight: bold;
+            animation: latido 1s infinite;
+        }
+
+        /* Animación latido */
+        @keyframes latido {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+    </style>
+</head>
+<body>
+    <video autoplay muted loop playsinline>
+        <source src="fondo.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+    </video>
+
+    <div class="contenido">
+        <!-- Cambia el número de WhatsApp en el href -->
+        <a class="whatsapp" href="https://wa.me/5491234567890" target="_blank">WHATSAPP</a>
+    </div>
+</body>
+</html>
